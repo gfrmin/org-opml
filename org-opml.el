@@ -175,7 +175,8 @@
           (setq lines (append lines '("  :PROPERTIES:")))
           (dolist (attr custom-attrs)
             (setq lines (append lines (list (format "  :%s: %s" (car attr) (cdr attr))))))
-          (setq lines (append lines '("  :END:"))))
+          (setq lines (append lines '("  :END:")))
+          (org-opml--set-conversion-data :has-headline-attributes nil))
         
         ;; Process children
         (when children

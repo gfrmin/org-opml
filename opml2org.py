@@ -73,6 +73,7 @@ def process_body(
                 for key, value in attrib.items():
                     yield f"  :{key}: {value}"
                 yield '  :END:'
+                data.has_headline_attributes = False
             
             if list(outline):
                 # Add blank line after properties if we have both properties and children
